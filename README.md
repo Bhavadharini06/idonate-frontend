@@ -16,6 +16,21 @@
 - **WhatsApp Sharing:** Share blood requests easily through WhatsApp.
 - **Progressive Web App:** Installable on supported devices, with a responsive interface and service worker-based caching.
 
+## 📸 Application Screenshots
+
+![Home Page](screenshots/idonate.png)
+![Registration](screenshots/registration.png)
+![Login](screenshots/login.png)
+![Email Verification](screenshots/email_verify.png)
+![Dashboard](screenshots/dashboard.png)
+![Blood Request Creation](screenshots/blood_creation.png)
+![Available Requests](screenshots/available_requests.png)
+![Accepted Requests](screenshots/accepted_requests.png)
+![Contact Donor](screenshots/contact_donor.png)
+![Map Navigation](screenshots/navigation.png)
+![Notifications](screenshots/notification.png)
+![Profile](screenshots/profile.png)
+
 ## 🏗️ System Architecture
 
 The application follows a frontend-backend architecture.
